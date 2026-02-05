@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+  <nav class="navbar">
+    <div class="logo">💰 <strong>EXPENSIFY! </strong></div>
+    <ul class="nav-links">
+      <li><a href="transactions.html">Transactions</a></li>
+      <li><a href="reports.html">Reports</a></li>
+      <li><a href="budget.html">Budget</a></li>
+      <li><a href="profile.html">Profile</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="themeToggle" class="theme-btn">🌙</button>
+      <button id="authButton" class="login-btn">Login / Register</button>
+    </div>
+  </nav>
+
+  <main class="dashboard-container">
+    <section class="stats-grid">
+      <div class="stat-card">
+        <h4>This Month Income</h4>
+        <p class="stat-value" id="incomeValue">$0</p>
+      </div>
+      <div class="stat-card">
+        <h4>This Month Expense</h4>
+        <p class="stat-value" id="expenseValue">$0</p>
+      </div>
+      <div class="stat-card">
+        <h4>Balance</h4>
+        <p class="stat-value" id="balanceValue">$0</p>
+      </div>
+      <div class="stat-card budget-card">
+        <h4>Budget Usage</h4>
+        <p class="stat-value" id="budgetValue">No budget set</p>
+      </div>
+    </section>
+
+    <section class="transactions-section">
+      <h3>Recent Transactions</h3>
+      <table class="transactions-table">
+        <thead>
+          <tr>
+            <th>When</th>
+            <th>Type</th>
+            <th>Category</th>
+            <th>Amount</th>
+            <th>Description</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="transactionsBody">
+          <tr><td colspan="6" style="text-align:center;">No transactions yet</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="tips">
+      <!-- <h3>Tips to how can you manage you budget !</h3> -->
+      <div id="categoryChart" class="chart-placeholder">
+        <p>No data available</p>
+      </div>
+    </section>
+
+  </main> 
+
+  <script src="script.js"></script>
+
+</body>
+</html>

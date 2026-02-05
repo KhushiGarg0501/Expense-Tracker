@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reports - EXPENSIFY!</title>  
+  <link rel="stylesheet" href="style.css">
+   <script src="https://cdn.jsdelivr.net/npm/chart.js@3.7.1/dist/chart.min.js"></script>
+</head>
+<body class="light">
+  <nav class="navbar">
+   <div class="logo">💰 <strong>EXPENSIFY! </strong></div>
+   <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a href="reports.html" class="active-link">Reports</a></li>
+    <li><a href="profile.html">Profile</a></li>
+    </ul>
+    <div class="nav-actions">
+         <button id="authButton" class="login-btn">Login / Register</button>
+   </div>
+  </nav>
+
+   <main class="reports-container">
+   <h1> Financial Reports</h1>
+ 
+<section class="report-controls">
+    <label for="timeframe">Select Timeframe:</label>
+    <select id="timeframe">
+     <option value="monthly">Monthly</option>
+       <option value="weekly">Weekly</option>
+      <option value="yearly">Yearly</option>
+    </select>
+   </section>
+
+       <section class="charts-grid">
+        <div class="chart-card">
+         <h3>Income vs. Expense Over Time</h3>
+        <div class="chart-canvas-container">
+        <canvas id="lineChart"></canvas>
+       </div>
+       </div>
+
+     <div class="chart-card">
+      <h3>Expense Distribution by Category</h3>
+        <div class="chart-canvas-container pie-chart-container">
+        <canvas id="pieChart"></canvas>
+      </div>
+       <p id="noDataMessage" class="no-data-msg" style="display:none;">Not enough data for a meaningful chart yet!</p>
+      </div>
+    </section>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>

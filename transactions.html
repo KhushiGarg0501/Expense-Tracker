@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Transactions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">💰 <strong>EXPENSIFY!</strong></div>
+    <a href="dashboard.html" class="login-btn">← Dashboard</a>
+  </nav>
+
+  <div class="form-container">
+    <h2>Add Transaction</h2>
+    <form id="transactionForm">
+      <select id="type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <select id="category">
+        <option>Food</option>
+        <option>Transport</option>
+        <option>Shopping</option>
+        <option>Utilities</option>
+        <option>Other</option>
+      </select>
+      <input type="number" id="amount" placeholder="Amount" required>
+      <input type="date" id="date" required>
+      <input type="text" id="description" placeholder="Description">
+      <button type="submit">Add</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
